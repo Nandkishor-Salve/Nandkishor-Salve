@@ -1,15 +1,15 @@
 <div align="center">
 
 <!-- Waving Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E3A8A,100:00D2FF&height=220&section=header&text=Nandkishor%20Prakash%20Salve&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer%20%26%20Cloud%20Solutions%20Architect&descSize=18&descAlignY=60&font=Outfit&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A1120,50:1E3A8A,100:00D2FF&height=220&section=header&text=Nandkishor%20Prakash%20Salve&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Senior%20DevSecOps%20Engineer%20and%20Cloud%20Solutions%20Architect&descSize=18&descAlignY=60&font=Outfit&animation=twinkling" width="100%" />
 
 <!-- Dual Animated Typing SVGs -->
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=750&lines=Principal+Azure+Cloud+Solutions+Architect;Multi-Region+3-Tier+Infrastructure+%26+DevSecOps+Lead;Zero-Trust+Network+Security+%26+IaC+Automation" alt="Typing SVG Line 1" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&pause=1000&color=00D2FF&center=true&vCenter=true&width=750&lines=Principal+Azure+Cloud+Solutions+Architect;Multi-Region+3-Tier+Infrastructure+and+DevSecOps+Lead;Zero-Trust+Network+Security+and+IaC+Automation" alt="Typing SVG Line 1" />
 </a>
 <br/>
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Azure+Front+Door+%7C+App+Gateway+WAF+%7C+Azure+Firewall+%7C+Bastion;India+%26+USA+Active-Active+VNets+%7C+Azure+Policy+%7C+Key+Vault" alt="Typing SVG Line 2" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&pause=1000&color=A78BFA&center=true&vCenter=true&width=750&lines=Azure+Front+Door+%7C+App+Gateway+WAF+%7C+Azure+Firewall+%7C+Bastion;India+and+USA+Active-Active+VNets+%7C+Azure+Policy+%7C+Key+Vault" alt="Typing SVG Line 2" />
 </a>
 
 <br/><br/>
